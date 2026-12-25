@@ -1,0 +1,31 @@
+﻿category,count,equipment_label
+01_徒手_bodyweight,110,Bodyweight
+02_哑铃_dumbbell,137,Dumbbell
+03_杠铃_barbell,86,Barbell
+04_壶铃_kettlebell,38,Kettlebell
+05_弹力带_band,31,Band
+06_绳索_cable,72,Cable Machine
+07_器械_machine,88,Machine
+08_长凳_bench,17,Bench
+09_引体杆_pullup_bar,13,Pull-up Bar
+10_悬挂带_suspension,50,Suspension Straps
+11_瑞士球_stability_ball,3,Stability Ball
+12_药球_medicine_ball,3,Medicine Ball
+13_跳箱_box,9,Box
+14_杠铃片_plate,3,Weight Plate
+15_椅子_chair,9,Chair
+16_墙面_wall,6,Wall
+17_深蹲架_squat_rack,0,Squat Rack
+18_双杠_dip_bar,5,Dip Bars
+19_地雷架_landmine,5,Landmine
+20_战绳_battle_rope,1,Battle Ropes
+21_雪橇_sled,2,Sled
+22_背包_backpack,2,Backpack
+23_毛巾_towel,7,Towel
+24_滑片_slider,3,Slider
+25_泡沫轴_foam_roller,1,Foam Roller
+26_腕力器_wrist_roller,1,Wrist Roller
+27_木棍_dowel,1,Dowel
+28_单车_bicycle,6,Bicycle
+29_杆_pole,2,Pole
+99_其他_uncategorized,0,未分类

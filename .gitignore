@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MoveKitGetter
+# 下载的视频目录（含按器械分类后的子文件夹）
+downloads/
+# 运行时数据：SQLite 数据库、元数据缓存与数据库备份
+data/
+# 本地虚拟环境
+.venv/
+venv/
+# Python 缓存
+__pycache__/
+*.py[cod]
+# 数据库与下载临时文件
+*.db
+*.db-journal
+*.db.bak-*
+*.sqlite
+*.sqlite3
+*.part
+# 分类脚本生成的待核查日志（结果文件已提交）
+needs_review.txt
+unmatched.txt
+# 本地截图
+.screenshots/

@@ -1,0 +1,31 @@
+# MoveKitGetter 全局配置
+# 相对路径均以本配置文件所在目录为基准解析。
+
+[crawler]
+# 动作包列表页地址模板，{page} 会替换为页码
+pack_url_template = "https://movekit.com/packs/complete-exercise-library?page={page}"
+# 抓取页码范围（含首尾）
+start_page = 1
+end_page = 30
+
+[http]
+# 单次请求连接与读取超时（秒）
+timeout_seconds = 30
+# 首次失败后的最大重试次数（总尝试次数 = 1 + max_retries）
+max_retries = 3
+# 重试指数退避基数（秒），第 n 次重试前等待 base * 2^(n-1)
+retry_backoff_seconds = 2.0
+# 每次访问前随机等待的秒数范围；设为 0 可关闭等待
+delay_min_seconds = 1.0
+delay_max_seconds = 3.0
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+[download]
+# 视频保存目录
+output_dir = "downloads"
+# 流式下载分块大小（字节）
+chunk_size = 65536
+
+[storage]
+# SQLite 数据库文件路径
+database_path = "data/movekit.db"
